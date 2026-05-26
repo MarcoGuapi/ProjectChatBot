@@ -92,6 +92,7 @@ def main():
     st.title("MediTurno")
 
     with st.sidebar:
+        st.image("images/mediturno_header.png")
         st.title("MediTurno")
         st.header("Historial de Chats")
         
