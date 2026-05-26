@@ -1,0 +1,30 @@
+[
+  {
+    "cedula": "1712345678",
+    "nombre": "Carlos Andrade",
+    "telefono": "0998765432",
+    "correo": "carlos.andrade@email.com",
+    "ciudad": "Quito"
+  },
+  {
+    "cedula": "0923456789",
+    "nombre": "María Zambrano",
+    "telefono": "0987654321",
+    "correo": "maria.z@email.com",
+    "ciudad": "Guayaquil"
+  },
+  {
+    "cedula": "1109876543",
+    "nombre": "Andrea Torres",
+    "telefono": "0976543210",
+    "correo": "andrea.t@email.com",
+    "ciudad": "Cuenca"
+  },
+  {
+    "cedula": "0604610907",
+    "nombre": "Marco Guapi",
+    "telefono": "0985753994",
+    "correo": "marco.guapi@gmail.com",
+    "ciudad": "Riobamba"
+  }
+]

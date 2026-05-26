@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "nombre": "Dr. Juan Pérez",
+    "especialidad_id": 1,
+    "centro_medico_id": 1
+  },
+  {
+    "id": 2,
+    "nombre": "Dra. Ana Morales",
+    "especialidad_id": 2,
+    "centro_medico_id": 1
+  },
+  {
+    "id": 3,
+    "nombre": "Dr. Ricardo Mena",
+    "especialidad_id": 5,
+    "centro_medico_id": 1
+  },
+  {
+    "id": 4,
+    "nombre": "Dr. Luis Romero",
+    "especialidad_id": 3,
+    "centro_medico_id": 2
+  },
+  {
+    "id": 5,
+    "nombre": "Dra. Carla Torres",
+    "especialidad_id": 4,
+    "centro_medico_id": 2
+  },
+  {
+    "id": 6,
+    "nombre": "Dr. Roberto Vélez",
+    "especialidad_id": 1,
+    "centro_medico_id": 3
+  },
+  {
+    "id": 7,
+    "nombre": "Dra. Patricia León",
+    "especialidad_id": 2,
+    "centro_medico_id": 3
+  },
+  {
+    "id": 8,
+    "nombre": "Dr. Esteban Ruiz",
+    "especialidad_id": 3,
+    "centro_medico_id": 3
+  },
+  {
+    "id": 9,
+    "nombre": "Dr. Miguel Torres",
+    "especialidad_id": 4,
+    "centro_medico_id": 4
+  },
+  {
+    "id": 10,
+    "nombre": "Dra. Sofía Herrera",
+    "especialidad_id": 5,
+    "centro_medico_id": 4
+  },
+  {
+    "id": 11,
+    "nombre": "Dr. Andrés Salazar",
+    "especialidad_id": 1,
+    "centro_medico_id": 5
+  },
+  {
+    "id": 12,
+    "nombre": "Dra. Camila Vega",
+    "especialidad_id": 3,
+    "centro_medico_id": 5
+  },
+  {
+    "id": 13,
+    "nombre": "Dr. Carlos Mendoza",
+    "especialidad_id": 1,
+    "centro_medico_id": 6
+  },
+  {
+    "id": 14,
+    "nombre": "Dra. Valeria Ortiz",
+    "especialidad_id": 2,
+    "centro_medico_id": 6
+  },
+  {
+    "id": 15,
+    "nombre": "Dra. Cecilia García",
+    "especialidad_id": 3,
+    "centro_medico_id": 6
+  },
+  {
+    "id": 16,
+    "nombre": "Dr. Hernán Vásquez",
+    "especialidad_id": 5,
+    "centro_medico_id": 6
+  },
+  {
+    "id": 17,
+    "nombre": "Dr. Fabricio Bravo",
+    "especialidad_id": 1,
+    "centro_medico_id": 7
+  },
+  {
+    "id": 18,
+    "nombre": "Dra. Mariana Pérez",
+    "especialidad_id": 3,
+    "centro_medico_id": 7
+  },
+  {
+    "id": 19,
+    "nombre": "Dr. Pablo Alarcón",
+    "especialidad_id": 4,
+    "centro_medico_id": 7
+  },
+  {
+    "id": 20,
+    "nombre": "Dr. Diego Celleri",
+    "especialidad_id": 1,
+    "centro_medico_id": 8
+  },
+  {
+    "id": 21,
+    "nombre": "Dra. Mónica Caiza",
+    "especialidad_id": 2,
+    "centro_medico_id": 8
+  },
+  {
+    "id": 22,
+    "nombre": "Dra. Elena Zambrano",
+    "especialidad_id": 3,
+    "centro_medico_id": 8
+  },
+  {
+    "id": 23,
+    "nombre": "Dr. Cristian Bravo",
+    "especialidad_id": 4,
+    "centro_medico_id": 8
+  },
+  {
+    "id": 24,
+    "nombre": "Dr. Patricio Olmedo",
+    "especialidad_id": 1,
+    "centro_medico_id": 9
+  },
+  {
+    "id": 25,
+    "nombre": "Dra. Gabriela Maldonado",
+    "especialidad_id": 3,
+    "centro_medico_id": 9
+  },
+  {
+    "id": 26,
+    "nombre": "Dr. Andrés Vinelli",
+    "especialidad_id": 4,
+    "centro_medico_id": 9
+  },
+  {
+    "id": 27,
+    "nombre": "Dr. Herbarth Torres",
+    "especialidad_id": 5,
+    "centro_medico_id": 9
+  }
+]

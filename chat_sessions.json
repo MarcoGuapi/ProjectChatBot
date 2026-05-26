@@ -1,0 +1,61 @@
+{
+    "8fd992ae-1f0c-41ae-bc7e-89bc6f6db31d": {
+        "title": "Nuevo Chat",
+        "messages": [
+            {
+                "role": "user",
+                "content": "Quiero agendar una cita"
+            },
+            {
+                "role": "assistant",
+                "content": "¡Hola! 👋 Soy **MediTurno**, tu asistente para agendar citas médicas.\n\nCon unos pocos datos te ayudo a encontrar el **mejor horario disponible** en nuestros centros médicos.\n\nPara comenzar, necesito identificarte. ¿Podrías escribir tu **número de cédula**? (10 dígitos)"
+            },
+            {
+                "role": "user",
+                "content": "0604610907"
+            },
+            {
+                "role": "assistant",
+                "content": "**Paso 1 de 4 · ¿En qué ciudad?**\n\n📋 **Resumen de tu cita:**\n⬜ **Ciudad:** _pendiente_\n⬜ **Centro médico:** _pendiente_\n⬜ **Especialidad:** _pendiente_\n⬜ **Disponibilidad:** _pendiente_\n\n¡Perfecto, Marco! Vamos a encontrar la mejor cita para ti. Solo necesito **4 cosas**: ciudad, centro, especialidad y horario.\n\n💡 Veo que tu ciudad registrada es **Riobamba**. Puedes elegirla o escribir otra.\n\n\n\n¿En qué **ciudad** te gustaría tu cita?\n\n1. **Cuenca**\n2. **Guayaquil**\n3. **Quito**\n4. **Riobamba**\n\n✏️ Responde con el nombre o el número de la opción.\n\n- _\"ayuda\"_ si tienes dudas"
+            }
+        ],
+        "created_at": "2026-05-22T20:41:21.932933",
+        "flow_state": "scheduling_ciudad",
+        "greeted": true,
+        "pending_question": null,
+        "verified_user": {
+            "cedula": "0604610907",
+            "nombre": "Marco Guapi",
+            "telefono": "0985753994",
+            "correo": "marco.guapi@gmail.com",
+            "ciudad": "Riobamba"
+        },
+        "scheduling": {
+            "ciudad": null,
+            "centro_medico_id": null,
+            "centro_medico_nombre": null,
+            "especialidad_id": null,
+            "especialidad_nombre": null,
+            "last_options": [
+                {
+                    "id": "Cuenca",
+                    "nombre": "Cuenca"
+                },
+                {
+                    "id": "Guayaquil",
+                    "nombre": "Guayaquil"
+                },
+                {
+                    "id": "Quito",
+                    "nombre": "Quito"
+                },
+                {
+                    "id": "Riobamba",
+                    "nombre": "Riobamba"
+                }
+            ],
+            "last_slots": [],
+            "cita_confirmada": null
+        }
+    }
+}

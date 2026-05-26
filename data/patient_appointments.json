@@ -1,0 +1,101 @@
+[
+  {
+    "cedula": "0604610907",
+    "cita_id": 101,
+    "fecha": "2026-03-10",
+    "hora": "09:00",
+    "estado": "completada",
+    "doctor": "Dr. Carlos Mendoza",
+    "especialidad": "Cardiología",
+    "centro_medico": "Rio Hospital",
+    "ciudad": "Riobamba"
+  },
+  {
+    "cedula": "0604610907",
+    "cita_id": 102,
+    "fecha": "2026-04-05",
+    "hora": "11:30",
+    "estado": "completada",
+    "doctor": "Dra. Valeria Ortiz",
+    "especialidad": "Dermatología",
+    "centro_medico": "Rio Hospital",
+    "ciudad": "Riobamba"
+  },
+  {
+    "cedula": "0604610907",
+    "cita_id": 103,
+    "fecha": "2026-05-18",
+    "hora": "15:00",
+    "estado": "completada",
+    "doctor": "Dr. Fabricio Bravo",
+    "especialidad": "Cardiología",
+    "centro_medico": "Hospital San Juan",
+    "ciudad": "Riobamba"
+  },
+  {
+    "cedula": "1712345678",
+    "cita_id": 201,
+    "fecha": "2026-02-20",
+    "hora": "08:00",
+    "estado": "completada",
+    "doctor": "Dr. Juan Pérez",
+    "especialidad": "Cardiología",
+    "centro_medico": "Hospital Metropolitano",
+    "ciudad": "Quito"
+  },
+  {
+    "cedula": "1712345678",
+    "cita_id": 202,
+    "fecha": "2026-04-12",
+    "hora": "10:00",
+    "estado": "completada",
+    "doctor": "Dra. Ana Morales",
+    "especialidad": "Dermatología",
+    "centro_medico": "Hospital Metropolitano",
+    "ciudad": "Quito"
+  },
+  {
+    "cedula": "0923456789",
+    "cita_id": 301,
+    "fecha": "2026-01-15",
+    "hora": "14:00",
+    "estado": "completada",
+    "doctor": "Dr. Roberto Vélez",
+    "especialidad": "Cardiología",
+    "centro_medico": "Clínica Kennedy",
+    "ciudad": "Guayaquil"
+  },
+  {
+    "cedula": "0923456789",
+    "cita_id": 302,
+    "fecha": "2026-05-08",
+    "hora": "16:30",
+    "estado": "completada",
+    "doctor": "Dr. Esteban Ruiz",
+    "especialidad": "Pediatría",
+    "centro_medico": "Clínica Kennedy",
+    "ciudad": "Guayaquil"
+  },
+  {
+    "cedula": "1109876543",
+    "cita_id": 401,
+    "fecha": "2026-03-22",
+    "hora": "09:30",
+    "estado": "completada",
+    "doctor": "Dr. Andrés Salazar",
+    "especialidad": "Cardiología",
+    "centro_medico": "Hospital Monte Sinaí",
+    "ciudad": "Cuenca"
+  },
+  {
+    "cedula": "1109876543",
+    "cita_id": 402,
+    "fecha": "2026-04-28",
+    "hora": "11:00",
+    "estado": "cancelada",
+    "doctor": "Dra. Camila Vega",
+    "especialidad": "Pediatría",
+    "centro_medico": "Hospital Monte Sinaí",
+    "ciudad": "Cuenca"
+  }
+]

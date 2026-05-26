@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Hospital Metropolitano",
+    "ciudad": "Quito",
+    "direccion": "Av. Mariana de Jesús y Nicolás Arteta",
+    "telefono": "02-399-8000",
+    "especialidades_ids": [1, 2, 5]
+  },
+  {
+    "id": 2,
+    "nombre": "Hospital Vozandes",
+    "ciudad": "Quito",
+    "direccion": "Av. Villalengua Oe2-37",
+    "telefono": "02-299-9999",
+    "especialidades_ids": [3, 4]
+  },
+  {
+    "id": 3,
+    "nombre": "Clínica Kennedy",
+    "ciudad": "Guayaquil",
+    "direccion": "Av. San Jorge",
+    "telefono": "04-210-0000",
+    "especialidades_ids": [1, 2, 3]
+  },
+  {
+    "id": 4,
+    "nombre": "Hospital Alcívar",
+    "ciudad": "Guayaquil",
+    "direccion": "Coronel y Cañar",
+    "telefono": "04-372-0100",
+    "especialidades_ids": [4, 5]
+  },
+  {
+    "id": 5,
+    "nombre": "Hospital Monte Sinaí",
+    "ciudad": "Cuenca",
+    "direccion": "Av. 12 de Abril",
+    "telefono": "07-284-5000",
+    "especialidades_ids": [1, 3]
+  },
+  {
+    "id": 6,
+    "nombre": "Rio Hospital",
+    "ciudad": "Riobamba",
+    "direccion": "Ciudadela Los Álamos 1, Calles Segundo Rosero y Miguel Araúz Jijón",
+    "telefono": "03-2607-100",
+    "especialidades_ids": [1, 2, 3, 5]
+  },
+  {
+    "id": 7,
+    "nombre": "Hospital San Juan",
+    "ciudad": "Riobamba",
+    "direccion": "Av. José Veloz",
+    "telefono": "03-296-3098",
+    "especialidades_ids": [1, 3, 4]
+  },
+  {
+    "id": 8,
+    "nombre": "Clínica Metropolitana Riobamba",
+    "ciudad": "Riobamba",
+    "direccion": "Junín entre España y García Moreno",
+    "telefono": "03-294-1930",
+    "especialidades_ids": [1, 2, 3, 4]
+  },
+  {
+    "id": 9,
+    "nombre": "Hospital Andino",
+    "ciudad": "Riobamba",
+    "direccion": "Calle Pastaza y Manabí, Sector Norte",
+    "telefono": "03-2600-153",
+    "especialidades_ids": [1, 3, 4, 5]
+  }
+]
